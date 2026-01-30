@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>تحدي المدن السورية 🇸🇾</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- الصفحة الرئيسية -->
+  <section id="home">
+    <h1>🏙️ تحدي المدن السورية</h1>
+    <p>اختار مدينتك وورجينا مين الأقوى 💪</p>
+    <button onclick="goToCities()">ابدأ التحدي</button>
+  </section>
+
+  <!-- اختيار المدينة -->
+  <section id="cities" class="hidden">
+    <h2>اختار مدينتك</h2>
+    <div class="cities-grid">
+      <button onclick="selectCity('دمشق')">دمشق</button>
+      <button onclick="selectCity('حلب')">حلب</button>
+      <button onclick="selectCity('حمص')">حمص</button>
+      <button onclick="selectCity('حماة')">حماة</button>
+      <button onclick="selectCity('اللاذقية')">اللاذقية</button>
+      <button onclick="selectCity('طرطوس')">طرطوس</button>
+      <button onclick="selectCity('دير الزور')">دير الزور</button>
+    </div>
+  </section>
+
+  <!-- صفحة اللعب -->
+  <section id="game" class="hidden">
+    <h2 id="cityName"></h2>
+    <div id="score">0</div>
+    <button id="popBtn">اضغط 💥</button>
+    <br>
+    <button class="small" onclick="showLeaderboard()">الترتيب</button>
+  </section>
+
+  <!-- الترتيب -->
+  <section id="leaderboard" class="hidden">
+    <h2>🏆 ترتيب المدن</h2>
+    <ul id="board"></ul>
+    <button class="small" onclick="backHome()">الصفحة الرئيسية</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

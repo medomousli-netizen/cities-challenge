@@ -1,0 +1,48 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 30px;
+}
+
+.hidden {
+  display: none;
+}
+
+h1, h2 {
+  margin-bottom: 10px;
+}
+
+button {
+  padding: 15px 25px;
+  margin: 10px;
+  font-size: 18px;
+  border: none;
+  border-radius: 12px;
+  background: #e53935;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #c62828;
+}
+
+.small {
+  font-size: 14px;
+  background: #555;
+}
+
+#score {
+  font-size: 60px;
+  margin: 20px 0;
+}
+
+.cities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
